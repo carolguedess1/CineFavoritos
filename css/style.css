@@ -1,0 +1,289 @@
+* {
+    margin: 0%;
+    padding: 0%;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    /* background-color: #0F0F0F; */
+    background-color: #050C38;
+    color: wheat;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    line-height: 1.0;
+    justify-content: center;
+}
+
+header {
+    background-color: #6700A3;
+    padding: 1.5em 0;
+    text-shadow: 1px 1px 2px rgba(13, 0, 37, 0.5);
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    max-width: 68.7em;
+    margin: 0 auto;
+    padding: 0 1.25em;
+    align-items: center;
+}
+
+#titulo {
+    color: wheat;
+    margin: 0; /* Remove margens padrão */
+    font-size: 2.5em;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+}
+
+.logo-line {
+    display: flex;
+    align-items: center;
+    gap: 0.6em; /* Espaço entre pipoca e título */
+    margin-bottom: 0.6em; /* Separa do menu */
+}
+
+.pipoca-icon {
+    width: 3em;
+    height: 3em;
+    transition: transform 0.3s ease;
+}
+
+.pipoca-icon:hover {
+    transform: rotate(15deg) scale(1.1); /* Animação divertida */
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5em;
+}
+
+nav a {
+    color: wheat;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: #a10094;
+}
+
+.hero {
+    background-color: #31024e;
+    text-align: center;
+    padding: 1.3em;
+    color: wheat;
+}
+
+.hero h2 {
+    font-size: 1.5em;
+    margin-bottom: 0.7em;
+    color: wheat;
+    text-shadow: 1px 1px 2px rgba(13, 0, 37, 0.5);
+}
+
+#sobre {
+    padding: 1em 0;
+    color: wheat;
+    text-align: center;
+}
+
+.servicos {
+    padding: 1.5em 0;
+}
+
+#sobre h2,
+.servicos h3 {
+    font-size: 1.3em;
+    text-align: center;
+    margin-bottom: 0.5em;
+    color: wheat;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
+    gap: 1.5em;
+    margin-top: 1em;
+}
+
+.card {
+    background-color: #1B2062;
+    padding: 1em;
+    border-radius: 0.2em;
+    transition: 0.3;
+    text-align: justify;
+}
+
+.card h4 {
+    margin-bottom: 0.5em;
+    text-align: center;
+    color: white;
+
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px #a10094;
+}
+
+#trailer{
+    color: #a10094;
+}
+
+#filmes {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza todo o conteúdo */
+    max-width: 75em;
+    margin: 0 auto; /* Centraliza a seção na página */
+    padding: 0 1.25em;
+}
+
+#tituloFilme {
+    text-align: center;
+    font-size: 2em;
+    padding: 1em 2em;
+    color: wheat;
+}
+
+.filme-container {
+    display: flex;
+    align-items: flex-start;
+    margin: 1.2em;
+    gap: 1.2em;
+    max-width: 62.5em;
+    margin-bottom: 1.8em;
+    clear: both;
+}
+
+.filme-container img {
+    width: 12.5em;
+    height: auto;
+    border-radius: 5px;
+}
+
+.filme-container:hover {
+    transform: translateY(-3px);
+    transition: transform 0.3s ease;
+    box-shadow: 0 5px 15px #a10094;
+}
+
+.filme-info {
+    max-width: 50em;
+}
+
+.filme-info h4 {
+    margin: 0 0 0.6em;
+}
+
+.filme-info p {
+    text-align: justify;
+    line-height: 1.4;
+    margin: 0;
+}
+
+#series {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza todo o conteúdo */
+    max-width: 75em;
+    margin: 0 auto; /* Centraliza a seção na página */
+    padding: 0 1.25em;
+}
+
+#tituloSeries {
+    text-align: center;
+    font-size: 2em;
+    padding: 1em 2em;
+    color: wheat;
+}
+
+.lista-series {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Centraliza os blocos horizontalmente */
+    gap: 1.8em;
+}
+
+.serie-container {
+    display: flex;
+    align-items: flex-start;
+    margin: 1.2em;
+    gap: 1.2em;
+    max-width: 62.5em;
+    margin-bottom: 1.8em;
+    clear: both;
+}
+
+.serie-container img {
+    width: 12.5em;
+    height: auto;
+    border-radius: 5px;
+}
+
+.serie-container:hover {
+    transform: translateY(-3px);
+    transition: transform 0.3s ease;
+    box-shadow: 0 5px 15px #a10094;
+}
+
+.serie-info {
+    max-width: 50em;
+}
+
+.serie-info h4 {
+    margin: 0 0 0.6em;
+}
+
+.serie-info p {
+    text-align: justify;
+    line-height: 1.4;
+    margin: 0;
+}
+
+footer {
+    background-color: #6700A3;
+    color: white;
+    text-align: center;
+    padding: 1em;
+    margin-top: auto;
+}
+
+@media only screen and (max-width: 765px) {
+    .filme-container {
+        display: block;
+        text-align: center;
+        border: 1px solid #6700A3;
+        box-shadow: black;
+        margin: 1.2em;
+        gap: 1.2em;
+        max-width: 62.5em;
+        margin-bottom: 1.8em;
+        clear: both;
+        transform: perspective(31.2em);
+    }
+
+    .serie-container {
+    display: block;
+    text-align: center;
+    border: 1px solid #6700A3;
+    box-shadow: black;
+    margin: 1.2em;
+    gap: 1.2em;
+    max-width: 62.5em;
+    margin-bottom: 1.8em;
+    clear: both;
+    transform: perspective(31.2em);
+}
+
+}
